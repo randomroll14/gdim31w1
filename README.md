@@ -30,6 +30,16 @@ Table 14:
 1. The cat and soccer ball had rigidbodies because they should be able to hit each other and bounce off walls. The goal should be a trigger because it should check when the ball enters it.
 2. The cat rotated really funnily which messed up the camera that was attached to it so all I had to do was lock the x and z rotations.
 
+### W5
+No class!
+
+### W6
+Member Variables: The class needs a gameObject variable to see which object to walk to (which you can change in inspector).
+Methods: The class needs the Start method to get the navMeshAgent and start moving to the game object selected in the member variable above. Doesn't need anything else because it doesn't change speed/direction midway through.
+
+### W7
+
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
