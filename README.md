@@ -38,7 +38,8 @@ Member Variables: The class needs a gameObject variable to see which object to w
 Methods: The class needs the Start method to get the navMeshAgent and start moving to the game object selected in the member variable above. Doesn't need anything else because it doesn't change speed/direction midway through.
 
 ### W7
-
+Linked Google Doc: https://docs.google.com/document/d/1R_bArpdyWDk7oLt_Y6eFAooJNsrQ6vkbxEgePz7vyaA/edit?tab=t.0
+BatW6 notes: Monobehavior, serialize field float speed, gameObject player, public StartChase() and public StopChase(), 
 
 ## Open-Source Assets
 ### W1
