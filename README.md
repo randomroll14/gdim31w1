@@ -41,6 +41,9 @@ Methods: The class needs the Start method to get the navMeshAgent and start movi
 Linked Google Doc: https://docs.google.com/document/d/1R_bArpdyWDk7oLt_Y6eFAooJNsrQ6vkbxEgePz7vyaA/edit?tab=t.0
 BatW6 notes: Monobehavior, serialize field float speed, gameObject player, public StartChase() and public StopChase(), 
 
+### W8
+The code in step 2 added to the transform.position (changing its world position rather than using transform.translate (which changes its relative position instead).
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
