@@ -44,6 +44,12 @@ BatW6 notes: Monobehavior, serialize field float speed, gameObject player, publi
 ### W8
 The code in step 2 added to the transform.position (changing its world position rather than using transform.translate (which changes its relative position instead).
 
+### W9
+In class, I managed to finish the player movement and the tilemap.
+
+### W10
+In class, I basically managed to finish the entirety of Milestone 2, but didn't do the playtesting yet.
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
