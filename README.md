@@ -1,3 +1,6 @@
+[GDIM 31 Final Milestone 2 Planning.pdf](https://github.com/user-attachments/files/35653113/GDIM.31.Final.Milestone.2.Planning.pdf)
+[GDIM 31 Final Milestone 2 Planning.pdf](https://github.com/user-attachments/files/35653112/GDIM.31.Final.Milestone.2.Planning.pdf)
+[GDIM 31 Final Milestone 2 Planning.pdf](https://github.com/user-attachments/files/35653109/GDIM.31.Final.Milestone.2.Planning.pdf)
 # in-class-activities
 ## Devlogs
 ### W1
@@ -49,6 +52,8 @@ In class, I managed to finish the player movement and the tilemap.
 
 ### W10
 In class, I basically managed to finish the entirety of Milestone 2, but didn't do the playtesting yet.
+<img width="978" height="670" alt="milestone 2 planning" src="https://github.com/user-attachments/assets/ef565e2c-ee7c-480d-b3ae-b412f9918232" />
+
 
 ## Open-Source Assets
 ### W1
